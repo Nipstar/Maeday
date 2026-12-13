@@ -52,8 +52,7 @@ export const segments: Segment[] = [
     implications: [
       {
         title: 'Repairs and residents',
-        text: 'A leak that reaches the unit below adds a repair, a displaced resident and an insurance conversation. The clock on a habitability repair also starts when the resident tells you.',
-        sources: ['repairClock'],
+        text: 'A leak that reaches the unit below adds a repair, a displaced resident and an insurance conversation. A timestamped call log also shows when the resident called and who you tried.',
       },
       {
         title: 'Leases that go elsewhere',

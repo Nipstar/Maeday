@@ -70,6 +70,9 @@ export default async function SegmentPage({ params }: Props) {
       <section className="wrap pt-14 pb-4 md:pt-[72px]">
         <div className="max-w-[860px]">
           <AnswerBlock heading={s.answerHeading} text={s.answer} />
+          <p className="mt-5 mb-0 text-[17px] leading-relaxed text-slate">
+            MaeDay&apos;s <Link href={routes.home}>property management answering service</Link> works the same way for every property type: your emergency list, your on-call ladder and a timestamped log of every call.
+          </p>
           <UpdatedDate className="mt-4" />
         </div>
       </section>

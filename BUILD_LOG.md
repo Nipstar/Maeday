@@ -328,3 +328,12 @@ Not built in v1. Each needs its sources re-fetched on the day it is written.
 - Sister-site link (footer and pricing FAQ) hidden with `site.sister.live: false` until that page is live.
 - Home FAQ on AppFolio, Buildium and Yardi now says Mae works with any property software that accepts data through an API or webhooks, set up on the setup call. `site.timing.integration` is no longer used. Andy to confirm this is offered at launch.
 - Filled: concurrent calls "20" and tour booking "planned, with no date yet" (suggested wording); Portfolio card extra "Lowest per-minute overage rate" (true from plan config). Andy to confirm Mae handles 20 calls at once on the Retell plan.
+
+## 13 December 2026: Search Console SEO fixes
+
+- Removed the `repairClock` source (contactcenterusa.com, a competitor) from `site.sources` and from the three cards that cited it (home, apartments, emergency maintenance answering). Copy reworded to need no citation. Texas AG and California DRE links unchanged.
+- Added internal links: home to the best hub and pricing, home body copy to the new guide, "property management answering service" to home from every segment, compare, guide and hub page.
+- Pricing title, H1 and meta now target cost searches. The FAQ "How much does a property management answering service cost?" feeds the visible FAQ and FAQPage JSON-LD.
+- New draft guide `/guides/emergency-repair-timelines-by-state/`: `draft: true` in `guides.ts`, so it is noindex and left out of the sitemap, llms.txt and the footer. Remove `draft` after legal review.
+- Sources read 13 December 2026 (all official): Florida s. 83.51 and 83.56 (leg.state.fl.us), Arizona ARS 33-1361 and 33-1364 (azleg.gov), NYC HPD heat and hot water page, Georgia DCA handbook PDF. Not read in full: North Carolina G.S. 42-42 (ncleg.gov returned 403 to a direct fetch; wording taken from the search-index excerpt of that page) and the Chicago RLTO summary PDF (chicago.gov returned Access Denied; wording taken from the search-index excerpt). Re-read both before publishing.
+- Scope: New York entry covers New York City only, Illinois entry covers Chicago only. No official statewide source was found for either.

@@ -47,6 +47,9 @@ export default function HubPage() {
         <UpdatedDate className="mt-4" />
         <div className="mt-8 max-w-[900px]">
           <AnswerBlock heading={hub.answer.heading} text={hub.answer.text} gateOk />
+          <p className="mt-5 mb-0 text-[17px] leading-relaxed text-slate">
+            MaeDay is our <Link href={routes.home}>property management answering service</Link>. For its plans and what counts as a minute, see <Link href={routes.pricing}>MaeDay pricing</Link>.
+          </p>
         </div>
       </section>
 

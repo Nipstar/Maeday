@@ -34,7 +34,7 @@ export function PlanSection({ heading = 'What does it cost?', id = 'price-h' }: 
           {fill('Call counts assume about {typicalCallMinutes} minutes a call.')}{' '}
           {builtPages.pricing && (
             <Link href={routes.pricing} className="font-semibold text-amber underline underline-offset-4 hover:text-white">
-              See full pricing and how it compares
+              See property management answering service pricing and how it compares
             </Link>
           )}
         </p>

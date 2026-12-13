@@ -2,14 +2,18 @@
 export const about = {
   title: 'About MaeDay | Antek Automation',
   metaDescription:
-    'MaeDay is built by Antek Automation, founded by Andy Norman after more than 30 years in field service, from field engineer to service manager.',
+    'MaeDay is built and run by Antek Automation, founded by Andy Norman after more than 30 years in field service, from field engineer to service manager.',
   eyebrow: 'About',
   h1: 'Who builds MaeDay',
   answer: {
     heading: 'Who is behind MaeDay?',
-    text: 'MaeDay is a service of {owner}, founded by {founder}. Andy spent more than 30 years in field service, from field engineer to service manager, where on-call schedules and escalation were part of the job. Antek Automation is a Certified Retell AI Partner and builds every MaeDay line with the manager on a setup call.',
+    text: 'MaeDay is built and run by {owner}, founded by {founder}. Andy spent more than 30 years in field service, from field engineer to service manager, where on-call schedules and escalation were part of the job. Antek Automation is a Certified Retell AI Partner and builds every MaeDay line with the manager on a setup call.',
   },
   sections: [
+    {
+      heading: 'Who runs MaeDay?',
+      text: ['MaeDay is built and run by {@antek}, an AI automation agency founded by Andy Norman and based in Andover, UK.'],
+    },
     {
       heading: 'Why on-call answering?',
       text: [

@@ -32,7 +32,6 @@ export const servicePage = {
       {
         title: 'No record, no defense',
         text: 'If a tenant says nobody responded, a voicemail you heard at 8am does not help. A log of who was called, and when, does.',
-        sources: ['repairClock'],
       },
     ] satisfies Card[],
     note: 'General information, not legal advice. Check the rules for your state and city.',

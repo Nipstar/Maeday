@@ -13,9 +13,15 @@ const hasCompare = (slug: string) => comparePages.some((c) => c.slug === slug);
 const hasGuide = (slug: string) => guides.some((g) => g.slug === slug);
 
 /** `live: false` renders the text without a link until that page is built. */
+const GUIDE_STATES = 'emergency-repair-timelines-by-state';
+
 export const richLinks: Record<string, { href: string; text: string; external?: boolean; live: boolean }> = {
   sister: { href: site.sister.url, text: site.sister.anchor, external: true, live: site.sister.live },
+  antek: { href: site.ownerUrl, text: site.owner, external: true, live: true },
+  home: { href: routes.home, text: 'property management answering service', live: true },
+  best: { href: routes.hub, text: 'best property management answering service', live: builtPages.hub },
   pricing: { href: routes.pricing, text: 'pricing', live: builtPages.pricing },
+  repairGuide: { href: routes.guide(GUIDE_STATES), text: 'emergency repair timelines by state', live: hasGuide(GUIDE_STATES) },
   service: { href: routes.service, text: 'how emergency answering works', live: builtPages.service },
   guide: {
     href: routes.guide('what-counts-as-a-maintenance-emergency'),

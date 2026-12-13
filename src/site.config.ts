@@ -52,6 +52,7 @@ export const site = {
   domain: env(process.env.NEXT_PUBLIC_SITE_URL, vercelPreviewUrl || 'https://propertymanagementafterhoursansweringservice.com').replace(/\/+$/, ''),
   shortDomain: 'callmaeday.com', // 301 to the main domain, Cloudflare redirect rule (getmaeday.com too)
   owner: 'Antek Automation', // never "Ltd" or "Limited"
+  ownerUrl: 'https://www.antekautomation.com',
   founder: 'Andy Norman',
   email: env(process.env.NEXT_PUBLIC_EMAIL, '[[EMAIL]]'),
   address: 'Chantry House, 38 Chantry Way, Andover SP10 1LZ, United Kingdom',
@@ -100,8 +101,8 @@ export const site = {
   },
   social: { retellPartner: 'Certified Retell AI Partner' },
   pricesChecked: '14 November 2026',
-  lastUpdated: '14 November 2026',
-  lastUpdatedIso: '2026-11-14',
+  lastUpdated: '13 December 2026',
+  lastUpdatedIso: '2026-12-13',
   copyrightYear: 2026,
   /**
    * Legal and buyer sources quoted on the site. Each one was fetched and read on `checked`
@@ -118,10 +119,45 @@ export const site = {
       url: 'https://www.dre.ca.gov/publications/ResourceGuidebook/gb09_dealingwith.html',
       checked: '14 November 2026',
     },
-    repairClock: {
-      label: 'Contact Center USA, property management answering service guide',
-      url: 'https://contactcenterusa.com/blog/property-management-answering-service',
-      checked: '14 November 2026',
+    floridaRepairs: {
+      label: 'Florida Statutes, s. 83.51, landlord obligation to maintain premises',
+      url: 'https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.51.html',
+      checked: '13 December 2026',
+    },
+    floridaTermination: {
+      label: 'Florida Statutes, s. 83.56, termination of rental agreement',
+      url: 'https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.56.html',
+      checked: '13 December 2026',
+    },
+    nycHeat: {
+      label: 'NYC Housing Preservation and Development, heat and hot water information',
+      url: 'https://www.nyc.gov/site/hpd/services-and-information/heat-and-hot-water-information.page',
+      checked: '13 December 2026',
+    },
+    chicagoRlto: {
+      label: 'City of Chicago, Residential Landlord and Tenant Ordinance summary',
+      url: 'https://www.chicago.gov/content/dam/city/depts/doh/RLTO/RLTO%20Summary_2023_EN_FINAL.pdf',
+      checked: '13 December 2026',
+    },
+    georgiaDca: {
+      label: 'Georgia Department of Community Affairs, Georgia Landlord-Tenant Handbook',
+      url: 'https://dca.georgia.gov/document/manuals/georgia-landlord-tenant-handbook-english/download',
+      checked: '13 December 2026',
+    },
+    arizonaRemedies: {
+      label: 'Arizona Revised Statutes 33-1361, noncompliance by landlord',
+      url: 'https://www.azleg.gov/ars/33/01361.htm',
+      checked: '13 December 2026',
+    },
+    arizonaServices: {
+      label: 'Arizona Revised Statutes 33-1364, failure to supply heat, water or essential services',
+      url: 'https://www.azleg.gov/ars/33/01364.htm',
+      checked: '13 December 2026',
+    },
+    northCarolinaRepairs: {
+      label: 'North Carolina General Statutes 42-42, landlord to provide fit premises',
+      url: 'https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_42/GS_42-42.html',
+      checked: '13 December 2026',
     },
     recordingConsent: {
       label: 'Rev, phone call recording laws by state',
@@ -149,6 +185,14 @@ export const site = {
     texasRepairDays: 'seven days',
     californiaRepairDays: '30 days',
     californiaUrgentDays: 'one to two days',
+    floridaNoticeDays: '7 days',
+    arizonaHealthDays: 'five days',
+    arizonaOtherDays: 'ten days',
+    chicagoRepairDays: '14 days',
+    northCarolinaAlarmDays: '15 days',
+    nycOutsideTemp: '55 degrees Fahrenheit',
+    nycDayTemp: '68 degrees Fahrenheit',
+    nycNightTemp: '62 degrees Fahrenheit',
     lowVolumeRentals: 'almost 350 rentals',
     lowVolumeCalls: 'fewer than four',
     costComplaintLow: 300,

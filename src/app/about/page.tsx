@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { isPlaceholder, site } from '@/site.config';
 import { about } from '@/content/about';
 import { fill } from '@/lib/format';
+import { Rich } from '@/lib/rich';
 import { pageMeta } from '@/lib/seo';
 import { routes } from '@/lib/routes';
 import { aboutPage, breadcrumbs } from '@/lib/schema';
@@ -40,13 +41,13 @@ export default function AboutPage() {
               <h2 className="m-0 text-[28px] leading-tight font-bold md:text-[34px]">{s.heading}</h2>
               {s.text.map((t) => (
                 <p key={t} className="mt-3 mb-0 text-lg leading-relaxed text-slate">
-                  {fill(t)}
+                  <Rich text={t} />
                 </p>
               ))}
             </div>
           ))}
           <p className="m-0 text-[15px] text-slate">
-            {site.name} is a service of {site.owner}. {[site.address, site.phone].filter((v) => !isPlaceholder(v)).map((v) => `${v} · `)}{site.email}
+            {site.name} is built and run by {site.owner}. {[site.address, site.phone].filter((v) => !isPlaceholder(v)).map((v) => `${v} · `)}{site.email}
           </p>
         </div>
       </section>

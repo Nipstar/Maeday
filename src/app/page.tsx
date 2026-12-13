@@ -5,7 +5,7 @@ import { home } from '@/content/home';
 import { homeFaqs } from '@/content/faqs';
 import { getSegment } from '@/content/segments';
 import { fill } from '@/lib/format';
-import { plain } from '@/lib/rich';
+import { Rich, plain } from '@/lib/rich';
 import { pageMeta } from '@/lib/seo';
 import { btn, chip } from '@/lib/ui';
 import { routes } from '@/lib/routes';
@@ -80,7 +80,9 @@ export default function Home() {
         <div className="wrap py-14 md:py-[72px]">
           <SectionHead id="implication-h" title={home.implication.heading} intro={home.implication.intro} className="mb-8" />
           <CardGrid cards={home.implication.cards} variant="outline" cols={2} />
-          <p className="mt-5 mb-0 text-sm text-slate">{home.implication.note}</p>
+          <p className="mt-5 mb-0 text-sm text-slate">
+            <Rich text={home.implication.note} />
+          </p>
         </div>
       </section>
 

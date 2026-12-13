@@ -34,7 +34,7 @@ export function indexableRoutes(): string[] {
     ...segments.map((s) => routes.segment(s.slug)),
     ...(builtPages.hub ? [routes.hub] : []),
     ...comparePages.map((c) => routes.compare(c.slug)),
-    ...guides.map((g) => routes.guide(g.slug)),
+    ...guides.filter((g) => !g.draft).map((g) => routes.guide(g.slug)),
     ...(builtPages.about ? [routes.about] : []),
   ];
 }

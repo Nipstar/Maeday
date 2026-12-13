@@ -8,7 +8,7 @@ import { LegalPage } from '@/components/LegalPage';
 /** Payment, notice, liability and governing law follow Antek Automation's Terms of Business at antekautomation.com/terms-of-business. */
 export const metadata: Metadata = pageMeta({
   title: 'Terms of service | MaeDay',
-  description: 'Terms of service for MaeDay, a service of Antek Automation.',
+  description: 'Terms of service for MaeDay, built and run by Antek Automation.',
   path: routes.terms,
   noindex: true,
 });
@@ -18,7 +18,7 @@ export default function Page() {
   return (
     <LegalPage title="Terms of service">
       <p className="mt-6">
-        {site.name} is a service of {site.owner}, a {site.legal.status} based at {site.address}. Contact: {mail}.
+        {site.name} is built and run by {site.owner}, a {site.legal.status} based at {site.address}. Contact: {mail}.
       </p>
 
       <h2>Summary</h2>

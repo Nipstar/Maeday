@@ -33,6 +33,10 @@ export const homeFaqs: Faq[] = [
 
 export const pricingFaqs: Faq[] = [
   {
+    q: 'How much does a property management answering service cost?',
+    a: 'MaeDay starts at {starter.price} a month for {starter.minutes} minutes, billed by the second. Setup is {setupFee.monthly} on monthly plans and waived on annual plans. The plans above show Growth and Portfolio.',
+  },
+  {
     q: 'What does the {setupFee.monthly} setup cover?',
     a: "Building your emergency list per property, your on-call ladder and retry timing, your leasing script, and test calls before you go live. It's free on annual plans.",
   },

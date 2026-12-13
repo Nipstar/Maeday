@@ -7,7 +7,7 @@ import { LegalPage } from '@/components/LegalPage';
 /** Retention periods and registration details follow Antek Automation's own policy at antekautomation.com/privacy-policy. */
 export const metadata: Metadata = pageMeta({
   title: 'Privacy policy | MaeDay',
-  description: 'Privacy policy for MaeDay, a service of Antek Automation.',
+  description: 'Privacy policy for MaeDay, built and run by Antek Automation.',
   path: routes.privacy,
   noindex: true,
 });
@@ -17,7 +17,7 @@ export default function Page() {
   return (
     <LegalPage title="Privacy policy">
       <p className="mt-6">
-        {site.name} is a service of {site.owner}, a {site.legal.status} based at {site.address}. ICO registration number{' '}
+        {site.name} is built and run by {site.owner}, a {site.legal.status} based at {site.address}. ICO registration number{' '}
         {site.legal.ico}. DUNS number {site.legal.duns}. Contact: {mail}.
       </p>
 

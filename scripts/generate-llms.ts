@@ -42,7 +42,7 @@ const pages: { name: string; path: string; summary: string }[] = [
   ...segments.map((s) => ({ name: s.name, path: routes.segment(s.slug), summary: plain(s.answer) })),
   ...(builtPages.hub ? [{ name: 'Best property management answering services compared', path: routes.hub, summary: plain(hub.answer.text) }] : []),
   ...comparePages.map((c) => ({ name: c.h1, path: routes.compare(c.slug), summary: plain(c.answer) })),
-  ...guides.map((g) => ({ name: g.h1, path: routes.guide(g.slug), summary: plain(g.answer) })),
+  ...guides.filter((g) => !g.draft).map((g) => ({ name: g.h1, path: routes.guide(g.slug), summary: plain(g.answer) })),
   ...(builtPages.about ? [{ name: 'About', path: routes.about, summary: plain(about.answer.text) }] : []),
 ];
 
@@ -50,7 +50,7 @@ const contact = [
   `- Book a ${site.setupCallMinutes}-minute setup call: ${site.bookingUrl}`,
   `- Hear a sample call: ${site.demoPhone.display}`,
   `- Email: ${site.email}`,
-  `- ${site.name} is a service of ${site.owner}, founded by ${site.founder}.`,
+  `- ${site.name} is built and run by ${site.owner} (${site.ownerUrl}), an AI automation agency founded by ${site.founder} and based in Andover, UK.`,
 ].join('\n');
 
 const llms = `# ${site.name}
@@ -99,7 +99,7 @@ ${cards(home.problem.cards)}
 
 ### ${home.implication.heading}
 ${cards(home.implication.cards)}
-${home.implication.note}
+${plain(home.implication.note)}
 
 ### ${home.needPayoff.heading}
 ${cards(home.needPayoff.items)}
@@ -226,7 +226,7 @@ ${fill(c.cost)}
 ${faqText(c.faqs)}`);
 }
 
-for (const g of guides) {
+for (const g of guides.filter((x) => !x.draft)) {
   const e = emergencyGuide;
   sections.push(`## ${g.h1} (${url(routes.guide(g.slug))})
 

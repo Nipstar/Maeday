@@ -2,14 +2,14 @@ import type { Card } from './types';
 
 /** /pricing/ copy (docs/BUILD_MAEDAY_SITE.md "Pricing"). Figures are {tokens}. */
 export const pricing = {
-  title: 'Property Management Answering Service Pricing | MaeDay',
+  title: 'Property Management Answering Service Cost and Pricing | MaeDay',
   metaDescription:
-    '{starter.price} a month for {starter.minutes} minutes, billed by the second. See what counts as a minute and how MaeDay compares with Ruby, Smith.ai and others.',
+    'Property management answering service cost: from {starter.price} a month for {starter.minutes} minutes, billed by the second. See plans, setup fees and what counts as a minute.',
   eyebrow: 'Pricing',
-  h1: 'Property management answering service pricing',
+  h1: 'Property management answering service cost and pricing',
   sub: '{starter.price} a month for {starter.minutes} minutes, billed by the second. Spam and wrong numbers are not counted. Setup is {setupFee.monthly} on monthly plans and free on annual plans.',
   answer: {
-    heading: 'What does a property management answering service cost?',
+    heading: 'How much does a property management answering service cost?',
     text: 'MaeDay costs {starter.price} a month for {starter.minutes} minutes, {growth.price} for {growth.minutes} or {portfolio.price} for {portfolio.minutes}, billed by the second. Spam, wrong numbers and calls under {minBillableSeconds} seconds are not counted. Setup is {setupFee.monthly} on monthly plans and free on annual plans. Calls to your on-call ladder count, because they are part of handling the emergency.',
   },
   planNote:

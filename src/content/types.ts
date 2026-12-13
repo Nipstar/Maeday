@@ -119,4 +119,6 @@ export type Guide = {
   answer: string;
   published: string;
   publishedIso: string;
+  /** Awaiting legal review: noindex, left out of the sitemap, llms.txt and footer until false or removed */
+  draft?: boolean;
 };

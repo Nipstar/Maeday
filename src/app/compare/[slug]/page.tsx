@@ -111,6 +111,9 @@ export default async function ComparePage({ params }: Props) {
         <div className="wrap max-w-[900px] py-14 md:py-[72px]">
           <h2 id="cost-h" className="m-0 text-[30px] leading-tight font-bold md:text-[40px]">{fill(c.costHeading)}</h2>
           <p className="mt-4 mb-0 text-lg leading-relaxed text-slate">{fill(c.cost)}</p>
+          <p className="mt-4 mb-0 text-lg leading-relaxed text-slate">
+            MaeDay is a <Link href={routes.home}>property management answering service</Link> built for after-hours emergencies at property managers.
+          </p>
           {builtPages.pricing && (
             <p className="mt-4 mb-0">
               <Link href={routes.pricing} className="font-semibold">See full MaeDay pricing</Link>

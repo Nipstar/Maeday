@@ -54,9 +54,8 @@ export const home = {
         text: 'A leak caught at 2am is one unit and a plumber. Found at 8am, it can be two units, a ceiling, and a second tenant who now has a complaint too.',
       },
       {
-        title: 'The repair clock starts when the tenant tells you',
-        text: 'Habitability timelines run from notice, not from when you play the voicemail. A timestamped call log is your evidence of when you heard and what you did.',
-        sources: ['repairClock'],
+        title: 'You need proof of when the tenant called',
+        text: 'A voicemail you play at 8am says nothing about 2am. A timestamped call log shows when the tenant called, who Mae tried and when someone answered.',
       },
       {
         title: 'Repair timelines are set by state law',
@@ -68,7 +67,7 @@ export const home = {
         text: 'If every call is urgent, none is. A tech called out for a squeaky door at midnight is slower to pick up the next time, and the next time may be the flood.',
       },
     ] satisfies Card[],
-    note: 'General information, not legal advice. Check the rules for your state and city.',
+    note: 'General information, not legal advice. Check the rules for your state and city, or see {@repairGuide} for how fast the rules say you must respond.',
   },
   needPayoff: {
     heading: 'What changes when the right person gets the call?',
@@ -115,7 +114,7 @@ export const home = {
   },
   better: {
     heading: 'When is something else the better choice?',
-    intro: "We'd rather you pick the right service than the wrong one with us.",
+    intro: "We'd rather you pick the right service than the wrong one with us. See the {@best} comparison, where every service is judged on the same criteria.",
     cards: [
       {
         title: 'You want a live person on every call',

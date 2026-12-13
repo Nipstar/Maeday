@@ -20,7 +20,7 @@ export function organization() {
     description: site.descriptor,
     email: site.email,
     areaServed: { '@type': 'Country', name: 'United States' },
-    parentOrganization: { '@type': 'Organization', '@id': parentId, name: site.owner },
+    parentOrganization: { '@type': 'Organization', '@id': parentId, name: site.owner, url: site.ownerUrl },
     founder: { '@type': 'Person', '@id': founderId, name: site.founder },
   };
 }
@@ -181,7 +181,7 @@ export function aboutPage({ path, description }: { path: string; description: st
       '@id': founderId,
       name: site.founder,
       jobTitle: 'Founder',
-      worksFor: { '@type': 'Organization', '@id': parentId, name: site.owner },
+      worksFor: { '@type': 'Organization', '@id': parentId, name: site.owner, url: site.ownerUrl },
     },
   };
 }

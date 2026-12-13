@@ -19,7 +19,8 @@ export function Footer() {
             </p>
             <p className="mt-2 mb-0 text-fog">{site.descriptor}.</p>
             <p className="mt-4 mb-0 text-sm text-mist">
-              {site.name} is a service of {site.owner}. Serving US property managers.{' '}
+              {site.name} is built and run by{' '}
+              <a href={site.ownerUrl} className={link}>{site.owner}</a>. Serving US property managers.{' '}
               {[site.address, site.phone].filter((v) => !isPlaceholder(v)).map((v) => `${v} · `)}
               {isPlaceholder(email) ? <span>{email}</span> : <a href={`mailto:${email}`} className={link}>{email}</a>}
             </p>
@@ -39,7 +40,7 @@ export function Footer() {
               How it works
             </Link>
             {builtPages.pricing && <Link href={routes.pricing} className={link}>Pricing</Link>}
-            {guides.map((g) => (
+            {guides.filter((g) => !g.draft).map((g) => (
               <Link key={g.slug} href={routes.guide(g.slug)} className={link}>
                 {g.navLabel}
               </Link>
